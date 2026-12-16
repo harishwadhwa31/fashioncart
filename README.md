@@ -18,7 +18,6 @@ payment step never passes through the assistant.
 **Demo video:**
 
 https://github.com/user-attachments/assets/92403da0-ff09-41b0-8693-c2d97a1efac2
-`
 
 ## Architecture
 

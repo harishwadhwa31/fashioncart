@@ -21,8 +21,14 @@
 import type { Catalog, Product } from "./loader.js";
 import type { Location } from "./schema.js";
 
-export const THUMBNAIL_TEMPLATE = "/images/{id}/thumb.webp";
-export const GALLERY_TEMPLATE = "/images/{id}/{n}.webp";
+/**
+ * Images are served with `Cache-Control: immutable` for a year, so a photo replaced at the same
+ * path would stay cached in every browser and app that has seen it. Bump this whenever photos in
+ * public/images change; the merchant's IMAGE_VERSION (packages/merchant/src/catalog.ts) must match.
+ */
+export const IMAGE_VERSION = "2026-12-16";
+export const THUMBNAIL_TEMPLATE = `/images/{id}/thumb.webp?v=${IMAGE_VERSION}`;
+export const GALLERY_TEMPLATE = `/images/{id}/{n}.webp?v=${IMAGE_VERSION}`;
 
 export function expandTemplate(template: string, vars: Record<string, string | number>): string {
   return template.replace(/\{(\w+)\}/g, (_, k) => String(vars[k] ?? ""));

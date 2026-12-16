@@ -14,7 +14,15 @@ Each SKU's `credit` in `data/catalog.json` (mirrored in `data/image_credits.json
 
 - `"source": "pexels"`: a stock photograph from Pexels, used under the Pexels License. Each one
   was reviewed at full size and kept only if no logo, wordmark, label text or brand-identifying
-  design was visible anywhere in frame. `url` is the photo's Pexels page.
+  design was visible anywhere in frame. `url` is the photo's Pexels page. Each photo was chosen
+  for its own product, not drawn from a shared pool, and no two products share a photo. Where a
+  garment is worn, the photo is cropped so that no face is visible. In sixteen of them a small
+  logo, garment label, hanger tag, maker's stamp or background packaging is blurred (FC-ACC-005,
+  FC-ACC-007, FC-ACC-008, FC-DRS-002, FC-DRS-003, FC-DRS-004, FC-DRS-008, FC-FTW-003, FC-FTW-006,
+  FC-SHT-001, FC-SHT-005, FC-SHT-006, FC-SHT-009, FC-SHT-010, FC-TRS-007, FC-TRS-008), and fifteen
+  are cropped to the product (FC-DRS-006, FC-FTW-007, FC-KUR-001, FC-KUR-002, FC-KUR-005,
+  FC-KUR-006, FC-KUR-007, FC-KUR-009, FC-KUR-010, FC-SHT-006, FC-TRS-002, FC-TRS-005, FC-TRS-006,
+  FC-TRS-007, FC-TRS-010).
 - `"source": "generated"`: a plain synthetic image drawn by `scripts/build_images.py --source
   synthetic` (CC0-1.0). Used wherever a photo could not be verified free of brand elements.
 

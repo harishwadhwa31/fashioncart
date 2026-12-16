@@ -728,7 +728,7 @@ Reaching rung 3 means rungs 1 and 2 **both** failed. Diagnose in this order:
 2. **Is `resourceDomains` populated and correct?** Step 6. An empty array or the wrong origin is
    the usual cause, and it traces back to `publicUrl` in step 3.
 3. **Is the URL the widget builds the URL you tested?** The widget derives thumbnails from
-   `envelope.imageBaseUrl` plus `envelope.thumbnailTemplate` (`/images/{id}/thumb.webp`), not
+   `envelope.imageBaseUrl` plus `envelope.thumbnailTemplate` (`/images/{id}/thumb.webp?v=<IMAGE_VERSION>`), not
    from a per-product field. That economy is worth 29% of the token cost, but it means a wrong
    `imageBaseUrl` breaks every image at once while the payload still looks perfectly healthy.
 

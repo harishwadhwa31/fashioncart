@@ -90,7 +90,7 @@ const payload = {
   total: all.length,
   hasMore: all.length > PAGE_SIZE,
   palette,
-  thumbnailTemplate: "/images/{id}/thumb.webp",
+  thumbnailTemplate: "/images/{id}/thumb.webp?v=2026-12-16",
   imageBaseUrl: IMAGE_BASE,
   facets: {
     categories: tally(page.map((p) => p.category)),

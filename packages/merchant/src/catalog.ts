@@ -100,9 +100,15 @@ export const IMAGE_BASE_URL = (
   process.env.IMAGE_BASE_URL || "http://localhost:3001"
 ).replace(/\/+$/, "");
 
+/**
+ * Cache-busting tag for the images, which are served `immutable` for a year: bump it whenever the
+ * photos change. Must match IMAGE_VERSION in packages/mcp-server/src/catalog/shape.ts.
+ */
+const IMAGE_VERSION = "2026-12-16";
+
 function absoluteImageUrl(path: string): string {
   if (/^https?:\/\//i.test(path)) return path;
-  return IMAGE_BASE_URL + (path.startsWith("/") ? path : "/" + path);
+  return IMAGE_BASE_URL + (path.startsWith("/") ? path : "/" + path) + `?v=${IMAGE_VERSION}`;
 }
 
 /**
