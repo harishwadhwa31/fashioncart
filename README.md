@@ -15,7 +15,9 @@ payment step never passes through the assistant.
 - Claude connector URL: `https://fashioncart-mcp.vercel.app/mcp` (setup steps at
   https://fashioncart-merchant.vercel.app/connect)
 
-**Demo video:** `<link to be added>`
+**Demo video:** `
+https://github.com/user-attachments/assets/92403da0-ff09-41b0-8693-c2d97a1efac2
+`
 
 ## Architecture
 
